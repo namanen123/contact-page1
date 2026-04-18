@@ -1,0 +1,11 @@
+{
+  "name": "contact-backend",
+  "version": "1.0.0",
+  "description": "Contact form backend using Resend on Vercel",
+  "type": "module",
+  "license": "ISC",
+  "dependencies": {
+    "resend": "^3.0.0"
+  }
+}
+
